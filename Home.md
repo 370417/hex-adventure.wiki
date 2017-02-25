@@ -1,1 +1,1 @@
-Welcome to the hex-adventure wiki!
+[[FAQ Friday | faq-friday]]
